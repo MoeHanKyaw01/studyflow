@@ -3,7 +3,7 @@ services:
     build: .
     container_name: studyflow-web
     ports:
-      - "8080:3000"
+      - "8084:3000"
     environment:
       DB_HOST: mysql
       DB_PORT: 3306
@@ -40,7 +40,7 @@ services:
     image: phpmyadmin:latest
     container_name: studyflow-phpmyadmin
     ports:
-      - "8081:80"
+      - "8083:80"
     environment:
       PMA_HOST: mysql
       PMA_PORT: 3306
